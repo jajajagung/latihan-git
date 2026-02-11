@@ -1,2 +1,1 @@
-belajar git pertama 
-tambah fitur login 
+baris dari main 
